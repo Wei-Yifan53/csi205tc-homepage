@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yifan.Wei | Student Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #f5f6fa;
+      color: #172033;
+      font: 16px/1.65 system-ui, sans-serif;
+    }
+
+    header {
+      background: #17263c;
+      color: #fff;
+      padding: 64px 0 56px;
+    }
+
+    .container {
+      width: min(90%, 900px);
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.5rem, 7vw, 4.5rem);
+      line-height: 1.1;
+    }
+
+    header p { max-width: 620px; color: #dae5f4; }
+    main { padding: 36px 0 48px; }
+    h2 { margin-bottom: 16px; }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 16px;
+    }
+
+    article {
+      background: #fff;
+      border: 1px solid #dce3ec;
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    article h3 { margin: 0 0 8px; }
+    article p { margin: 0; color: #47556a; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Yifan.Wei</h1>
+      <p>I am a university student interested in Python, networking,
+         and data analysis. This portfolio shows three projects from my coursework.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Coursework Projects</h2>
+    <div class="projects">
+      <article>
+        <h3>TCP and UDP Video Streaming</h3>
+        <p>I built two Python socket applications and compared frame delivery
+           and latency. I used Wireshark to inspect the traffic.</p>
+      </article>
+      <article>
+        <h3>Hadoop and Spark Word Count</h3>
+        <p>I ran both frameworks on the same text files and compared their
+           word counts and elapsed times.</p>
+      </article>
+      <article>
+        <h3>Iris Classification</h3>
+        <p>I trained a decision tree with Spark MLlib and evaluated it using
+           accuracy, weighted F1, and a confusion matrix.</p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
